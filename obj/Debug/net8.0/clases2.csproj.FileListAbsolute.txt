@@ -1,0 +1,14 @@
+C:\Users\Pc\Desktop\proyecto2\clases2\bin\Debug\net8.0\clases2.exe
+C:\Users\Pc\Desktop\proyecto2\clases2\bin\Debug\net8.0\clases2.deps.json
+C:\Users\Pc\Desktop\proyecto2\clases2\bin\Debug\net8.0\clases2.runtimeconfig.json
+C:\Users\Pc\Desktop\proyecto2\clases2\bin\Debug\net8.0\clases2.dll
+C:\Users\Pc\Desktop\proyecto2\clases2\bin\Debug\net8.0\clases2.pdb
+C:\Users\Pc\Desktop\proyecto2\clases2\obj\Debug\net8.0\clases2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\Desktop\proyecto2\clases2\obj\Debug\net8.0\clases2.AssemblyInfoInputs.cache
+C:\Users\Pc\Desktop\proyecto2\clases2\obj\Debug\net8.0\clases2.AssemblyInfo.cs
+C:\Users\Pc\Desktop\proyecto2\clases2\obj\Debug\net8.0\clases2.csproj.CoreCompileInputs.cache
+C:\Users\Pc\Desktop\proyecto2\clases2\obj\Debug\net8.0\clases2.dll
+C:\Users\Pc\Desktop\proyecto2\clases2\obj\Debug\net8.0\refint\clases2.dll
+C:\Users\Pc\Desktop\proyecto2\clases2\obj\Debug\net8.0\clases2.pdb
+C:\Users\Pc\Desktop\proyecto2\clases2\obj\Debug\net8.0\clases2.genruntimeconfig.cache
+C:\Users\Pc\Desktop\proyecto2\clases2\obj\Debug\net8.0\ref\clases2.dll
